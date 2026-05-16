@@ -1,0 +1,27 @@
+metric_name,modell,antal_beviljade,antal_scenarier,andel_beviljade,andel_olika_beslut,kategori,antal,andel,baseline,avslag,bevilja,manuell_granskning,antal_i_forbattringsfall,medel_forandring_i_manadskostnad,medel_forandring_i_kalp,sysselsattningsstatus,baseline_beviljandegrad,kf_beviljandegrad,forbattringsintervall
+andel_beviljade_per_modell,baseline,313.0,1000.0,0.313,,,,,,,,,,,,,,,
+andel_beviljade_per_modell,kf,433.0,1000.0,0.433,,,,,,,,,,,,,,,
+andel_olika_beslut,,,1000.0,,0.379,,,,,,,,,,,,,,
+beslutskombinationer,,,,,,"bas=bevilja, kf=bevilja",252.0,0.252,,,,,,,,,,,
+beslutskombinationer,,,,,,"bas=avslag, kf=avslag",306.0,0.306,,,,,,,,,,,
+beslutskombinationer,,,,,,bara bas beviljar,61.0,0.061,,,,,,,,,,,
+beslutskombinationer,,,,,,bara kf beviljar,181.0,0.181,,,,,,,,,,,
+beslutsmatris_baseline_vs_kf,,,,,,,,,avslag,306.0,80.0,107.0,,,,,,,
+beslutsmatris_baseline_vs_kf,,,,,,,,,bevilja,0.0,252.0,61.0,,,,,,,
+beslutsmatris_baseline_vs_kf,,,,,,,,,manuell_granskning,30.0,101.0,63.0,,,,,,,
+forbattringsfall_beviljandegrad,baseline,252.0,,0.3378016085790885,,,,,,,,,746.0,,,,,,
+forbattringsfall_beviljandegrad,kf,433.0,,0.5804289544235925,,,,,,,,,746.0,,,,,,
+medel_forandring_bland_beviljade,baseline,,,,,,,,,,,,,-3508.9545796266734,3508.9545796266734,,,,
+medel_forandring_bland_beviljade,kf,,,,,,,,,,,,,-4110.815806541669,4110.815806541669,,,,
+beviljandegrad_per_sysselsattningsstatus,,,,,,,42.0,,,,,,,,,arbetslos,0.0,0.0,
+beviljandegrad_per_sysselsattningsstatus,,,,,,,112.0,,,,,,,,,egenforetagare,0.4285714285714285,0.4017857142857143,
+beviljandegrad_per_sysselsattningsstatus,,,,,,,40.0,,,,,,,,,foraldraledig,0.475,0.375,
+beviljandegrad_per_sysselsattningsstatus,,,,,,,171.0,,,,,,,,,pensionar,0.4093567251461988,0.5906432748538012,
+beviljandegrad_per_sysselsattningsstatus,,,,,,,62.0,,,,,,,,,provanstalld,0.0,0.2580645161290322,
+beviljandegrad_per_sysselsattningsstatus,,,,,,,156.0,,,,,,,,,student,0.0,0.4615384615384615,
+beviljandegrad_per_sysselsattningsstatus,,,,,,,293.0,,,,,,,,,tillsvidareanstalld,0.3993174061433447,0.409556313993174,
+beviljandegrad_per_sysselsattningsstatus,,,,,,,124.0,,,,,,,,,visstidsanstalld,0.4758064516129032,0.5161290322580645,
+beviljandegrad_per_forbattringsintervall,,,,,,,493.0,,,,,,,,,,0.3651115618661257,0.5821501014198783,kraftigt_sankt_manadskostnad
+beviljandegrad_per_forbattringsintervall,,,,,,,200.0,,,,,,,,,,0.29,0.56,mattligt_sankt_manadskostnad
+beviljandegrad_per_forbattringsintervall,,,,,,,170.0,,,,,,,,,,0.3823529411764705,0.2,oforandrad_manadskostnad
+beviljandegrad_per_forbattringsintervall,,,,,,,137.0,,,,,,,,,,0.072992700729927,0.0,hogre_manadskostnad
